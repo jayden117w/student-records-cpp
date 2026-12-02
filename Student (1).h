@@ -5,12 +5,12 @@
 using namespace std;
 
 class Student{
-    protected:
+    private:
             string name;
             int id;
             double gpa;
     
-    public:
+    protected:
         Student (string name, int id, double gpa);
         virtual ~Student(); // this allows for proper cleanup of derived classes
     
