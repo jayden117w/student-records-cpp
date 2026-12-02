@@ -1,4 +1,4 @@
-#include "Grad.h"
+#include "grad.h"
 #include <iostream>
 
 using namespace std;
