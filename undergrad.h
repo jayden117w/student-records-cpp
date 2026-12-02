@@ -1,6 +1,6 @@
 #ifndef UNDERGRAD_H 
 #define UNDERGRAD_H 
-#include "Student.h"
+#include "student.h"
 
 #include <string>
 using namespace std;
