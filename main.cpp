@@ -1,6 +1,6 @@
-#include "Student.h"
-#include "Undergrad.h"
-#include "Grad.h"
+#include "student.h"
+#include "undergrad.h"
+#include "grad.h"
 
 #include <iostream>
 using namespace std;
