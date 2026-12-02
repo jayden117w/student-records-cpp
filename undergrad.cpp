@@ -1,4 +1,4 @@
-#include "Undergrad.h"
+#include "undergrad.h"
 #include <iostream>
 
 using namespace std;
