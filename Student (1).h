@@ -5,7 +5,7 @@
 using namespace std;
 
 class Student{
-    protected:
+    private:
             string name;
             int id;
             double gpa;
