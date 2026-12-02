@@ -1,6 +1,6 @@
 #ifndef GRAD_H
 #define GRAD_H
-#include "Student.h"
+#include "student.h"
 
 using namespace std;
 
